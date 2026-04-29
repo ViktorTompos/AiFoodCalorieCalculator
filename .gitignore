@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+obj/
+.vs/
+
+# Visual Studio
+.vscode/
+*.user
+*.suo
+
+# IDE
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+packages/
+node_modules/

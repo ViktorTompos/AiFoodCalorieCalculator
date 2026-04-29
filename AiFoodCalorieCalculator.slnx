@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AiFoodCalorieCalculator.Cli/AiFoodCalorieCalculator.Cli.csproj" />
+  <Project Path="AiFoodCalorieCalculator.Core/AiFoodCalorieCalculator.Core.csproj" />
+  <Project Path="AiFoodCalorieCalculator.UI/AiFoodCalorieCalculator.UI.csproj" />
+</Solution>
